@@ -1,0 +1,1 @@
+{"description":"Funniest one-line out-of-office reply — make.fun bounty entry","license":"MIT","name":"funniest-one-line-out-of-office-reply","scripts":{"start":"node main.ts","test":"node main.ts"},"type":"module","version":"1.0.0"}
